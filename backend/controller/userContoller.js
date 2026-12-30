@@ -46,7 +46,7 @@ export const login=async(req,res)=>{
                 message: "User not found"
             });
         }
-        const isMatch=bcrypt.compare(password,extUser.password);
+        const isMatch=await bcrypt.compare(password,extUser.password);
         if(!isMatch){
             return res.status(401).json({
                 message: "Invalid Email or Password"
