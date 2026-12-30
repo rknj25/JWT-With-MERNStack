@@ -29,7 +29,7 @@ const Login = () => {
 
     try {
       const res = await axios.post(
-        'https://jwt-with-mernstack-1.onrender.com/api/login',
+        'https://jwt-with-mernstack.onrender.com/api/login',
         form
       );
 

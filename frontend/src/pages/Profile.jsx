@@ -25,7 +25,7 @@ const Profile = () => {
 
         // Call protected API
         const res = await axios.get(
-          'https://jwt-with-mernstack-1.onrender.com/api/profile',
+          'https://jwt-with-mernstack.onrender.com/api/profile',
           {
             headers: {
               Authorization: `Bearer ${token}`
